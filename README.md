@@ -76,6 +76,7 @@ In the following, be critical, not all articles are written by specialists. Some
 
 #### Libraries
 - [Astronomaly](https://github.com/MichelleLochner/astronomaly) A flexible framework for anomaly detection in astronomy.
+- [Second-Shadow](https://github.com/nazeeh111/Second-Shadow) - Stellar occultation campaign planner and asteroid-moon null-result exclusion checker (MIT, includes the 21 Dec 2026 (396) Aeolia campaign).
 
 #### Tutorials
 - [Rubin Observatory Tutorial Jupyter Notebooks for Data Preview 0](https://github.com/rubin-dp0/tutorial-notebooks)
