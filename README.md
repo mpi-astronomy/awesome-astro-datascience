@@ -76,6 +76,7 @@ In the following, be critical, not all articles are written by specialists. Some
 
 #### Libraries
 - [Astronomaly](https://github.com/MichelleLochner/astronomaly) A flexible framework for anomaly detection in astronomy.
+- [gaia-harpoon](https://github.com/y22t19053/gaia-harpoon) — Zero-queue HTTP-Range Parquet reader and 32-core BLS multi-period lightcurve discovery pipeline for ESA Gaia DR4's 343 TB `EpochPhotometry` and `GaiaSourceEnvironment` tables (`AGPL-3.0-only`).
 
 #### Tutorials
 - [Rubin Observatory Tutorial Jupyter Notebooks for Data Preview 0](https://github.com/rubin-dp0/tutorial-notebooks)
